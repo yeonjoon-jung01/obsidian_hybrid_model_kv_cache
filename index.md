@@ -13,3 +13,4 @@
 - [[Experiments/G003 H200 비용 진단]] — B32×32K에서 실제 mask 커널을 우선 검증할 근거와 해석 한계.
 - [[Experiments/G003 32요청 학습 스크린]] — 고정 S8 threshold로 추가 24개 요청을 검사한 위치·원천 parent 민감도.
 - [[Decisions/002 보정과 최종평가 분리]] — Q8 후보 선택 규칙과 봉인된 paired 최종 평가 설계.
+- [[Experiments/G005 H200 실제 mask 커널]] — 6개 조건의 라우팅 포함 attention 시간과 mask·계측 한계.
