@@ -18,3 +18,5 @@
 - [[Findings/지연 손상과 물리 그룹 단위]] — 고정 경로의 지연 손상과 공동 closure로 줄어드는 논리적 절감.
 - [[Experiments/G005 실제 모델 마지막 층 검증]] — 동일 mask logits·KV append/reopen 일치와 첫 profiler 시도 실패.
 - [[Experiments/G005 H200 장치 DRAM 읽기]] — 두 커널에서 gate mask와 같은 수 무작위 mask가 비슷하게 줄인 장치 읽기.
+- [[Decisions/003 Q8 탈락과 음성 대조 고정]] — 세 native 후보의 보정 탈락과 24건 확장·held-out 평가의 제한된 역할.
+- [[Findings/숨은 상태와 gate 특징의 탐색 대조]] — 같은 명목 q에서 달라진 실제 비용 때문에 gate 고유 이점은 판정할 수 없음.
