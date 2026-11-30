@@ -11,3 +11,4 @@
 - [[Experiments/G002 E0 및 비용 파일럿]] — L40S 상태 보존 17개 검사와 4요청 비용·horizon 관측 결과.
 - [[Experiments/G003 S8 학습 스크린]] — 4K/16K 학습 요청의 비용, 시점 선택 대조와 24개 추가 측정 결정.
 - [[Experiments/G003 H200 비용 진단]] — B32×32K에서 실제 mask 커널을 우선 검증할 근거와 해석 한계.
+- [[Experiments/G003 32요청 학습 스크린]] — 고정 S8 threshold로 추가 24개 요청을 검사한 위치·원천 parent 민감도.
