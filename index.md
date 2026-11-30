@@ -17,3 +17,4 @@
 - [[Findings/즉시 KL과 gate 타이밍의 한계]] — 보정에서 H1은 정적에 유리, H2의 시점 대조는 불확정.
 - [[Findings/지연 손상과 물리 그룹 단위]] — 고정 경로의 지연 손상과 공동 closure로 줄어드는 논리적 절감.
 - [[Experiments/G005 실제 모델 마지막 층 검증]] — 동일 mask logits·KV append/reopen 일치와 첫 profiler 시도 실패.
+- [[Experiments/G005 H200 장치 DRAM 읽기]] — 두 커널에서 gate mask와 같은 수 무작위 mask가 비슷하게 줄인 장치 읽기.
