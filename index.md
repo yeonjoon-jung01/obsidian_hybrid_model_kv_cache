@@ -16,3 +16,4 @@
 - [[Experiments/G005 H200 실제 mask 커널]] — 6개 조건의 라우팅 포함 attention 시간과 mask·계측 한계.
 - [[Findings/즉시 KL과 gate 타이밍의 한계]] — 보정에서 H1은 정적에 유리, H2의 시점 대조는 불확정.
 - [[Findings/지연 손상과 물리 그룹 단위]] — 고정 경로의 지연 손상과 공동 closure로 줄어드는 논리적 절감.
+- [[Experiments/G005 실제 모델 마지막 층 검증]] — 동일 mask logits·KV append/reopen 일치와 첫 profiler 시도 실패.
