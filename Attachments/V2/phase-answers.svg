@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="848" height="349" viewBox="0 0 848 349" role="img">
+  <title>Which phase needs access to the old document?</title>
+  <desc>Whole-answer exact matches on 128 questions per task, from 64 source bundles. Data table in ../phase-confirm-result/.</desc>
+  <rect x="0" y="0" width="848" height="349" fill="#ffffff" />
+  <text x="24" y="32" font-family="sans-serif" font-size="21" fill="#132938" font-weight="bold" text-anchor="start">Which phase needs access to the old document?</text>
+  <text x="24" y="58" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="start">Qwen3.5-4B, streamed question, old-prefix keys blocked only in the indicated phase.</text>
+  <text x="322" y="103" font-family="sans-serif" font-size="15" fill="#203946" font-weight="bold" text-anchor="middle">Both</text>
+  <text x="466" y="103" font-family="sans-serif" font-size="15" fill="#203946" font-weight="bold" text-anchor="middle">Question only</text>
+  <text x="610" y="103" font-family="sans-serif" font-size="15" fill="#203946" font-weight="bold" text-anchor="middle">Answer only</text>
+  <text x="754" y="103" font-family="sans-serif" font-size="15" fill="#203946" font-weight="bold" text-anchor="middle">Neither</text>
+  <text x="24" y="150" font-family="sans-serif" font-size="17" fill="#203946" font-weight="bold" text-anchor="start">Natural QA</text>
+  <rect x="266" y="121" width="112" height="38" fill="#edf2f4" />
+  <rect x="266" y="153" width="56.875" height="6" fill="#167798" />
+  <text x="322" y="144" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">65 / 128</text>
+  <rect x="410" y="121" width="112" height="38" fill="#edf2f4" />
+  <rect x="410" y="153" width="40.25" height="6" fill="#167798" />
+  <text x="466" y="144" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">46 / 128</text>
+  <rect x="554" y="121" width="112" height="38" fill="#edf2f4" />
+  <rect x="554" y="153" width="0.875" height="6" fill="#167798" />
+  <text x="610" y="144" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">1 / 128</text>
+  <rect x="698" y="121" width="112" height="38" fill="#edf2f4" />
+  <rect x="698" y="153" width="0.0" height="6" fill="#167798" />
+  <text x="754" y="144" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <text x="24" y="205" font-family="sans-serif" font-size="17" fill="#203946" font-weight="bold" text-anchor="start">Direct table lookup</text>
+  <rect x="266" y="176" width="112" height="38" fill="#edf2f4" />
+  <rect x="266" y="208" width="50.75" height="6" fill="#167798" />
+  <text x="322" y="199" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">58 / 128</text>
+  <rect x="410" y="176" width="112" height="38" fill="#edf2f4" />
+  <rect x="410" y="208" width="0.0" height="6" fill="#167798" />
+  <text x="466" y="199" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <rect x="554" y="176" width="112" height="38" fill="#edf2f4" />
+  <rect x="554" y="208" width="0.0" height="6" fill="#167798" />
+  <text x="610" y="199" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <rect x="698" y="176" width="112" height="38" fill="#edf2f4" />
+  <rect x="698" y="208" width="0.0" height="6" fill="#167798" />
+  <text x="754" y="199" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <text x="24" y="260" font-family="sans-serif" font-size="17" fill="#203946" font-weight="bold" text-anchor="start">Two-hop chain</text>
+  <rect x="266" y="231" width="112" height="38" fill="#edf2f4" />
+  <rect x="266" y="263" width="0.0" height="6" fill="#167798" />
+  <text x="322" y="254" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <rect x="410" y="231" width="112" height="38" fill="#edf2f4" />
+  <rect x="410" y="263" width="0.0" height="6" fill="#167798" />
+  <text x="466" y="254" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <rect x="554" y="231" width="112" height="38" fill="#edf2f4" />
+  <rect x="554" y="263" width="0.0" height="6" fill="#167798" />
+  <text x="610" y="254" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <rect x="698" y="231" width="112" height="38" fill="#edf2f4" />
+  <rect x="698" y="263" width="0.0" height="6" fill="#167798" />
+  <text x="754" y="254" font-family="sans-serif" font-size="15" fill="#203946" font-weight="normal" text-anchor="middle">0 / 128</text>
+  <text x="24" y="310" font-family="sans-serif" font-size="14" fill="#203946" font-weight="normal" text-anchor="start">Same contexts, not equal read budgets. The chain has no dense headroom.</text>
+  <text x="24" y="332" font-family="sans-serif" font-size="13" fill="#203946" font-weight="normal" text-anchor="start">Three of 384 first tokens differ between streamed and concatenated dense: do not equate implementations.</text>
+</svg>
