@@ -25,4 +25,8 @@
 
 분석·재현: 연구 저장소 `campaigns/v5/{lag-diagnostic,layer-time-harm,layer-time-pilot,roadmap}`. CPU 원본 확인과 새 GPU 자유 생성을 구분했다. 다음 단계는 해당 시스템/과제의 기준선과 고유 예산 검증을 통과할 때만 진행한다.
 
-<!-- v5-layer-time-pilot:7466389:pending -->
+<!-- v5-layer-time-pilot:7466389:recorded -->
+
+## V5 파일럿 검증 상태
+
+원본 7466389: FAILED. 모든 원본 생성과 채점의 무결성이 확인되지 않아 정확도·길이·정책 간 순위를 보고하지 않는다. 이는 모델의 성능 실패로 해석하지 않는다. 자동 GPU 재제출 없음.
