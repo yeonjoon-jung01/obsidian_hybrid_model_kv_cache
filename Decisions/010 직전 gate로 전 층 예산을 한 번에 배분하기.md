@@ -22,4 +22,8 @@
 
 근거: 연구 저장소 `campaigns/v5/global-lag-replay` (절차 d1b0c1b, 검증 36c4ddd), `campaigns/v5/global-lag-pilot` (원본 구현 6d4e7d5), `campaigns/v5/global-pages` (CPU 참조 b95ed4e), `campaigns/v4/compat` (별도 기술 진단). 관련: [[Methods/GQA 안에서 V 채널만 나누어 읽기]].
 
-<!-- v5-global-lag-pilot:7466757:pending -->
+<!-- v5-global-lag-pilot:7466757:recorded -->
+
+## 기술 종료 — 정답 측정 없음
+
+원본 7466757은 모델 추론 전 작업 디렉터리 검증에서 종료됐다. 동일한 원본 디렉터리를 가리키는 심볼릭 링크와 실제 경로가 문자열로 달랐다. 작업의 점수·출력 봉인은 없다. 009의 7466389도 같은 이유로 종료됐다. 실제 두 원본 아카이브에서 원인과 변경 후보의 무결성 검사를 CPU로 재현했다(연구 저장소 `campaigns/v5/receipt-path-preflight`, 4a91b44). 새 방식의 실행·정답·성능 검증은 별도이며 원래 작업을 성공으로 처리하지 않는다.
