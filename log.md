@@ -179,3 +179,8 @@
 
 <!-- kv-followup:unit:7468238:graded:689a233134eb0d09069358b77c029db5b4a8bdd7ee2080a57d1c6b94e3415556 -->
 [[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
+
+## [2026-12-02] 4K/64K 합성 희소 커널 — 후속 근거
+
+<!-- kv-followup:synth:7468297:graded:60ac6f6d19dc52546ef78f53476a9dbec55af7cb9c470306d580250c2e863c67 -->
+[[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
