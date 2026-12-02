@@ -222,3 +222,8 @@
 
 <!-- kv-followup:shared-bridge-4096:7471852:graded:1acf603e73843a8eca8457035839031cbbf424290910216ff329006648998153 -->
 [[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
+
+## [2026-12-02] 재실험 · 공유 dense 시작점 · 65536 토큰 — 후속 근거
+
+<!-- kv-followup:shared-bridge-65536:7471851:graded:b6994ca3e0706962a1171cfdc2e7d111a6094cd36f7203e137d8212c2a066989 -->
+[[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
