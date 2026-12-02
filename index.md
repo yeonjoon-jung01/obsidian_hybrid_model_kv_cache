@@ -99,3 +99,5 @@
 - [[Experiments/V6 집계 - tileqa]]
 
 - [[Experiments/V6 집계 - phase]]
+
+- [[Experiments/V6 집계 - wide]]

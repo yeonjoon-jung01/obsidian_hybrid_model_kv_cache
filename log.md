@@ -278,3 +278,5 @@
 - 2026-12-02 · [[Experiments/V6 집계 - tileqa]]
 
 - 2026-12-02 · [[Experiments/V6 집계 - phase]]
+
+- 2026-12-02 · [[Experiments/V6 집계 - wide]]
