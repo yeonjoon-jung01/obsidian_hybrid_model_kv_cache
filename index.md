@@ -87,3 +87,5 @@
 - [[Decisions/015 미검증 가설의 대조 실험 목록]] — 예산, 시점, 한계효용, K32, 채널, 도구와 serving의 대조.
 
 - [[Experiments/V6 집계 - public]]
+
+- [[Experiments/V6 집계 - agentic]]
