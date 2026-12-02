@@ -204,3 +204,8 @@
 
 <!-- kv-followup:func4096:7468374:technical:d27847bc5da5387613cdc726b7e04c1b9ac6351446802f6e40ea1b27da1db78b -->
 [[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
+
+## [2026-12-02] 짝지은 길이별 dense 대비 차이 — 후속 근거
+
+<!-- kv-followup:length-delta:—:invalid:6b148aeeb3e80117a3d9d1dadf052f7494f826f7f866768248bb0dd3f7954c2c -->
+[[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
