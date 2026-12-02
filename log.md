@@ -292,3 +292,6 @@
 - 2026-12-02 · [[Experiments/V6 집계 - primary]]
 
 - 2026-12-02 · [[Experiments/V6 집계 - secondary]]
+
+## [2026-12-02 UTC] 64K 최종 답과 공개 기준선 대조
+[[Findings/64K 정답에서 gate 시점과 고정 배분을 다시 비교]]에 채점된 실험군과 세 미완료 경로를 구분했다.
