@@ -91,3 +91,5 @@
 - [[Experiments/V6 집계 - agentic]]
 
 - [[Experiments/V6 집계 - marginal]]
+
+- [[Experiments/V6 집계 - tiles]]
