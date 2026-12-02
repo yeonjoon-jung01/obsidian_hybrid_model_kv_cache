@@ -95,3 +95,5 @@
 - [[Experiments/V6 집계 - tiles]]
 
 - [[Experiments/V6 집계 - refresh]]
+
+- [[Experiments/V6 집계 - tileqa]]
