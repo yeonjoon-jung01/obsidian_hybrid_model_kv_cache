@@ -115,3 +115,5 @@
 - [[Experiments/V6 집계 - secondary]]
 
 - [[Findings/64K 정답에서 gate 시점과 고정 배분을 다시 비교]] — 14/17 실험군 채점 시점: 128문서 정답, 공개 기준선, V 생략률과 미채점 사유.
+
+- [[Experiments/V6 집계 - dose]]
