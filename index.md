@@ -89,3 +89,5 @@
 - [[Experiments/V6 집계 - public]]
 
 - [[Experiments/V6 집계 - agentic]]
+
+- [[Experiments/V6 집계 - marginal]]
