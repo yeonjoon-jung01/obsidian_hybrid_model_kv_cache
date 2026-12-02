@@ -194,3 +194,8 @@
 
 <!-- kv-followup:func65536:7468372:technical:46cb624e979a357401f2ad5bd0c0c5387b07e1d1a007c6305c1330602ed9dd8b -->
 [[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
+
+## [2026-12-02] 실험 4 · 50/75/90.625% — 후속 근거
+
+<!-- kv-followup:stress:7469086:graded:4d8d167168d03904dff40589999168169cb05dfc2f78abac8036d343f3f2cadd -->
+[[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
