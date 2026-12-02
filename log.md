@@ -290,3 +290,5 @@
 - 2026-12-02 · [[Experiments/V6 집계 - live]]
 
 - 2026-12-02 · [[Experiments/V6 집계 - primary]]
+
+- 2026-12-02 · [[Experiments/V6 집계 - secondary]]
