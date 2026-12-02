@@ -199,3 +199,8 @@
 
 <!-- kv-followup:stress:7469086:graded:4d8d167168d03904dff40589999168169cb05dfc2f78abac8036d343f3f2cadd -->
 [[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
+
+## [2026-12-02] 4K 길이 대조 — 후속 근거
+
+<!-- kv-followup:func4096:7468374:technical:d27847bc5da5387613cdc726b7e04c1b9ac6351446802f6e40ea1b27da1db78b -->
+[[Experiments/실험 4와 길이 대조 후속 집계]]에 원본 확인 결과를 추가했다.
