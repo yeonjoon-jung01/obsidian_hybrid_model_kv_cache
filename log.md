@@ -272,3 +272,5 @@
 - 2026-12-02 · [[Experiments/V6 집계 - marginal]]
 
 - 2026-12-02 · [[Experiments/V6 집계 - tiles]]
+
+- 2026-12-02 · [[Experiments/V6 집계 - refresh]]

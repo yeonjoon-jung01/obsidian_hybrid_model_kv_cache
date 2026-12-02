@@ -93,3 +93,5 @@
 - [[Experiments/V6 집계 - marginal]]
 
 - [[Experiments/V6 집계 - tiles]]
+
+- [[Experiments/V6 집계 - refresh]]
