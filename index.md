@@ -103,3 +103,5 @@
 - [[Experiments/V6 집계 - wide]]
 
 - [[Experiments/V6 집계 - clock]]
+
+- [[Experiments/V6 집계 - tiledose]]

@@ -282,3 +282,5 @@
 - 2026-12-02 · [[Experiments/V6 집계 - wide]]
 
 - 2026-12-02 · [[Experiments/V6 집계 - clock]]
+
+- 2026-12-02 · [[Experiments/V6 집계 - tiledose]]
